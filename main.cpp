@@ -1,5 +1,8 @@
 #include "functions.h"
 #include <iostream>
+#ifdef _WIN32
+#include <Windows.h>
+#endif
 
 using namespace std;
 
@@ -10,6 +13,12 @@ User* currentUser = nullptr;
 int nextTaskId = 1;
 
 int main() {
+    // 设置控制台编码为UTF-8，解决中文乱码问题
+#ifdef _WIN32
+    SetConsoleOutputCP(CP_UTF8);
+    SetConsoleCP(CP_UTF8);
+#endif
+    
     cout << "======================================" << endl;
     cout << "       欢迎使用时间管理系统" << endl;
     cout << "======================================" << endl;

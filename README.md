@@ -8,11 +8,7 @@
 Time_manage_system/
 ├── types.h              # 数据结构和枚举定义
 ├── functions.h          # 函数声明和全局变量声明
-├── file_handler.cpp     # 文件读写操作实现
-├── user_manager.cpp     # 用户登录注册功能实现
-├── task_manager.cpp     # 任务管理功能实现（增删改查、提醒）
-├── analyzer.cpp         # 任务分析功能实现
-├── menu.cpp             # 菜单界面实现
+├── system.cpp           # 所有功能模块的实现（合并了之前的多个文件）
 ├── main.cpp             # 主程序入口
 ├── Makefile             # 编译配置文件
 ├── User.txt             # 用户信息存储文件
@@ -52,13 +48,9 @@ Time_manage_system/
 mingw32-make -f Makefile
 
 # 或手动编译
-g++ -c file_handler.cpp
-g++ -c user_manager.cpp
-g++ -c task_manager.cpp
-g++ -c analyzer.cpp
-g++ -c menu.cpp
+g++ -c system.cpp
 g++ -c main.cpp
-g++ -o time_management_system.exe file_handler.o user_manager.o task_manager.o analyzer.o menu.o main.o
+g++ -o time_management_system.exe system.o main.o
 ```
 
 ### Linux / macOS
@@ -125,3 +117,13 @@ task_id,task_name,task_type,user_type,status,create_date,due_date,description,is
 ## 许可证
 
 本项目仅供学习交流使用
+
+## 更新日志
+
+### 2026-03-20
+
+1. **代码结构优化**：将多个功能模块文件（file_handler.cpp、user_manager.cpp、task_manager.cpp、analyzer.cpp、menu.cpp）合并为一个system.cpp文件，提高代码可维护性。
+
+2. **乱码问题修复**：在main.cpp中添加了设置控制台编码为UTF-8的代码，解决了Windows环境下中文显示乱码的问题。
+
+3. **功能改进**：修改了registerUser()函数，在注册新用户后立即保存用户信息到文件，确保用户可以在注册后立即登录系统。
