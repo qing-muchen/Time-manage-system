@@ -1,0 +1,3 @@
+username,password,user_type
+student1,123456,student
+teacher1,123456,teacher

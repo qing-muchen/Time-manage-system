@@ -1,0 +1,11 @@
+# 任务信息文件格式说明
+# task_id,task_name,task_type,user_type,status,create_date,due_date,description,is_recurring,recurring_type
+# task_id: 任务 ID
+# task_name: 任务名称
+# user_type: 用户类型 (student/teacher)
+# status: 状态 (0-未处理，1-正在处理，2-已经处理，3-需要返工)
+# create_date: 创建日期 (YYYY-MM-DD)
+# due_date: 截止日期 (YYYY-MM-DD)
+# description: 任务描述
+# is_recurring: 是否周期性任务 (0-否，1-是)
+# recurring_type: 周期类型 (daily/weekly/monthly/once)

@@ -1,0 +1,24 @@
+# 编译产物
+*.o
+*.exe
+*.obj
+*.out
+time_management_system.exe
+
+# 临时文件
+*.tmp
+*.swp
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# IDE 配置
+.vscode/
+.idea/
+*.iml
+
+# 数据文件（可选，如果需要版本控制可以删除此行）
+# User.txt
+# List.txt
